@@ -1,0 +1,17 @@
+{
+ "name": "vlm4_minicpmv",
+ "group": "P4_VLM",
+ "stage": "S-infer",
+ "verdict": "pass",
+ "reason": "stable, accuracy above chance",
+ "metric": "accuracy (synthetic Sort-of-CLEVR, 200 questions)",
+ "value": 0.87,
+ "chance": 0.35,
+ "first10_loss": null,
+ "last10_loss": null,
+ "gpu_h": 0.051,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-26 17:14",
+ "notes": "MiniCPM-V (OpenBMB); weights openbmb/MiniCPM-V-4; shape 1.000, relation 0.740; parsable replies 200/200; peak VRAM 7.8 GiB; seed 777"
+}
